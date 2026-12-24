@@ -1,0 +1,20 @@
+diff --git a/src/system_sdl.go b/src/system_sdl.go
+index 4cad1db..d81dc64 100644
+--- a/src/system_sdl.go
++++ b/src/system_sdl.go
+@@ -251,6 +251,15 @@ func (w *Window) GetScaledViewportSize() (int32, int32, int32, int32) {
+ 		y = (int32(winHeight) - resizedHeight) / 2
+ 	}
+ 
++	// Min-Hapi: when the window can hold a whole multiple of the game
++	// resolution, use it, so every source pixel covers the same area.
++	gw, gh := int32(sys.cfg.Video.GameWidth), int32(sys.cfg.Video.GameHeight)
++	if k := Min(int32(winWidth)/gw, int32(winHeight)/gh); k >= 1 {
++		resizedWidth, resizedHeight = gw*k, gh*k
++		x = (int32(winWidth) - resizedWidth) / 2
++		y = (int32(winHeight) - resizedHeight) / 2
++	}
++
+ 	return x, y, resizedWidth, resizedHeight
+ }
+ 
