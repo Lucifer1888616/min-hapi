@@ -4,6 +4,10 @@ A 2D fighting game in the manner of an early-1990s 16-bit console, built on the
 [IKEMEN GO](https://github.com/ikemen-engine/Ikemen-GO) engine. **Status: playable prototype (0.1.1).**
 Every sprite, arena, sound and song is generated from source by the scripts here.
 
+![Screenshots](docs/images/screenshots.png)
+
+**Download:** ready-to-play Linux and Windows builds are in [`downloads/`](downloads/).
+
 ## Play (Linux Mint / Ubuntu)
 
 ```bash
@@ -52,5 +56,7 @@ cd game && LD_LIBRARY_PATH=lib ../build/engine/Ikemen_GO_Linux
 | `tests/` | Automated bouts, move checks, input checks |
 | `docs/` | Controls, roadmap, bibles, asset pipeline, testing |
 | `licenses/` | Third-party licence texts |
+| `downloads/` | Ready-to-play builds |
+| `books/` | *The Pleiadian Wars*, Volumes 1-3 (CC BY-SA 4.0) |
 
 Generated files (`game/`, `build/`, `dist/`) are not committed.

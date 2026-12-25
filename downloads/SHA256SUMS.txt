@@ -1,0 +1,2 @@
+809ce9906b31e9cbeaf768af968f9f5f45879f6cf836bb5c8745f6dc42402bea  min-hapi-0.1.1-linux.tar.gz
+66015db944fff37bbd2370b27ae9293dc64f42305768485f66d5a0ecdfb743d9  min-hapi-0.1.1-windows.zip

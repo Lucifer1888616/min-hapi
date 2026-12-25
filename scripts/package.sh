@@ -23,6 +23,7 @@ stage() { # $1 = platform
   cp -a "$ROOT/patches" "$d/source/"
   tar -C "$ROOT/.." -czf "$d/source/min-hapi-source.tar.gz" --exclude=.git --exclude=__pycache__ \
     --exclude="$(basename "$ROOT")/build" --exclude="$(basename "$ROOT")/dist" --exclude="$(basename "$ROOT")/game" \
+    --exclude="$(basename "$ROOT")/downloads" --exclude="$(basename "$ROOT")/books" \
     "$(basename "$ROOT")"
   echo "$d"
 }
